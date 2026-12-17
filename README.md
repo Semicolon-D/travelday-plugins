@@ -4,7 +4,9 @@
 
 Connect your AI assistant to [TravelDay](https://travelday.ai), your travel record. Ask where you have been, how many days you spent in each country and what your visa windows look like, and import bookings from your own email.
 
-What the plugin contains and what it sends: [travelday/README.md](travelday/README.md).
+Use your preferences and history to compare destinations, review travel costs and draft a weekend or a year of trips. Drafts stay separate from your travel record.
+
+Learn what the plugin contains and what it sends in [travelday/README.md](travelday/README.md).
 
 ## Install
 

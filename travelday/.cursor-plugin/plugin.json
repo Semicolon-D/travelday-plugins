@@ -1,7 +1,7 @@
 {
   "name": "travelday",
-  "version": "1.2.0",
-  "description": "Connect TravelDay to your assistant: ask about your travel record and visa days, and import bookings from your email.",
+  "version": "1.3.0",
+  "description": "Plan trips with TravelDay, check your travel history and visa days, and import bookings from your email.",
   "author": {
     "name": "TravelDay"
   },

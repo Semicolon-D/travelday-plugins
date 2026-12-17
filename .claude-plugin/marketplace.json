@@ -10,7 +10,7 @@
       "name": "travelday",
       "displayName": "TravelDay",
       "source": "./travelday",
-      "description": "Connect TravelDay to your assistant: ask about your travel record and visa days, and import bookings from your email.",
+      "description": "Plan trips with TravelDay, check your travel history and visa days, and import bookings from your email.",
       "category": "travel",
       "tags": [
         "travel",
