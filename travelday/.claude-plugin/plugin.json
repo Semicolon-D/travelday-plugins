@@ -1,0 +1,25 @@
+{
+  "name": "travelday",
+  "displayName": "TravelDay",
+  "version": "1.2.0",
+  "description": "Connect TravelDay to your assistant: ask about your travel record and visa days, and import bookings from your email.",
+  "author": {
+    "name": "TravelDay",
+    "url": "https://travelday.ai"
+  },
+  "homepage": "https://travelday.ai/docs/mcp",
+  "license": "Proprietary",
+  "keywords": [
+    "travel",
+    "visa",
+    "schengen",
+    "flights",
+    "trips",
+    "email-import"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://travelday.ai/docs/mcp",
+  "supportUrl": "https://travelday.ai/support",
+  "privacyPolicyUrl": "https://travelday.ai/privacy",
+  "termsOfServiceUrl": "https://travelday.ai/terms"
+}

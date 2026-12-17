@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "travelday",
+  "version": "1.2.0",
+  "description": "Connect TravelDay to your assistant: ask about your travel record and visa days, and import bookings from your email.",
+  "author": {
+    "name": "TravelDay",
+    "url": "https://travelday.ai"
+  },
+  "homepage": "https://travelday.ai/docs/mcp",
+  "license": "Proprietary",
+  "keywords": [
+    "travel",
+    "visa",
+    "schengen",
+    "flights",
+    "trips",
+    "email-import"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "TravelDay",
+        "shortDescription": "Your trips and visa days",
+        "longDescription": "TravelDay keeps your travel record: every country and day you have been somewhere, your flights, trips and stays. Connect it to ask about that record in plain language.\n\nAsk how many days you have spent in the Schengen area in the last 180, whether a planned trip keeps you within your visa, where you were in May, or when your next trip starts. Get travel advisories, city safety and practical facts for a destination.\n\nIf your assistant can already read your email, it can find booking confirmations and send TravelDay the travel facts: never email bodies, attachments or payment details.\n\nNothing is saved without you. Every change arrives in TravelDay as a proposal you review and approve. Some features need a TravelDay Plus account.",
+        "developerName": "TravelDay",
+        "category": "Travel",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "brandColor": "#0D9488",
+        "brandColorDark": "#2DD4BF",
+        "defaultPrompt": [
+          "Import my travel from email into TravelDay",
+          "How many days have I spent in the Schengen area in the last 180?",
+          "Which countries have I visited, and how many days in each?"
+        ],
+        "websiteURL": "https://travelday.ai",
+        "supportURL": "https://travelday.ai/support",
+        "privacyPolicyURL": "https://travelday.ai/privacy",
+        "termsOfServiceURL": "https://travelday.ai/terms"
+      }
+    }
+  }
+}

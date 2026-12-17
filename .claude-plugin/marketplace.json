@@ -1,0 +1,26 @@
+{
+  "name": "travelday",
+  "description": "TravelDay's official plugins.",
+  "owner": {
+    "name": "TravelDay",
+    "url": "https://travelday.ai"
+  },
+  "plugins": [
+    {
+      "name": "travelday",
+      "displayName": "TravelDay",
+      "source": "./travelday",
+      "description": "Connect TravelDay to your assistant: ask about your travel record and visa days, and import bookings from your email.",
+      "category": "travel",
+      "tags": [
+        "travel",
+        "visa",
+        "schengen",
+        "flights",
+        "trips",
+        "email-import"
+      ],
+      "homepage": "https://travelday.ai/docs/mcp"
+    }
+  ]
+}

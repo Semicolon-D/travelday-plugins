@@ -1,0 +1,10 @@
+{
+  "name": "travelday",
+  "version": "1.2.0",
+  "description": "Connect TravelDay to your assistant: ask about your travel record and visa days, and import bookings from your email.",
+  "mcpServers": {
+    "travelday": {
+      "httpUrl": "https://travelday.ai/api/mcp"
+    }
+  }
+}

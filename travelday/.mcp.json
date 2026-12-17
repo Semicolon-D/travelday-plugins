@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "travelday": {
+      "type": "http",
+      "url": "https://travelday.ai/api/mcp"
+    }
+  }
+}
